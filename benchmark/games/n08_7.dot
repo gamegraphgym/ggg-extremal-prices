@@ -1,0 +1,23 @@
+digraph G {
+v0 [name="v0", player=0, priority=3];
+v1 [name="v1", player=1, priority=0];
+v2 [name="v2", player=0, priority=1];
+v3 [name="v3", player=0, priority=2];
+v4 [name="v4", player=1, priority=2];
+v5 [name="v5", player=1, priority=5];
+v6 [name="v6", player=1, priority=5];
+v7 [name="v7", player=0, priority=5];
+v0->v7;
+v0->v3;
+v1->v1;
+v2->v2;
+v2->v0;
+v3->v4;
+v3->v3;
+v4->v1;
+v4->v3;
+v5->v1;
+v6->v7;
+v6->v2;
+v7->v4;
+}
